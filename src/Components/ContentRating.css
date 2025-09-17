@@ -1,5 +1,10 @@
 /* ImageRatingComponent.css */
+body {
+  text-align: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
 
+}
 .content-rating {
     text-align: center;
     margin-bottom: 20px;
@@ -7,6 +12,7 @@
     align-items: center;
     justify-content: center;
     flex-direction: column;
+    color: white;
   }
   
   .image {
